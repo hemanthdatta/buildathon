@@ -1,0 +1,9 @@
+
+> backend@1.0.0 dev
+> npx tsc && node dist/server.js
+
+File-based database initialized with initial data
+File-based database initialized with initial data
+File-based database initialized with initial data
+MONGO_URL not defined - running with mock data
+backend v1 live. port:3002. date: 9/14/2025, 5:48:50 PM .

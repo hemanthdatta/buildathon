@@ -1,0 +1,68 @@
+[
+  {
+    "id": "CONV001",
+    "customer_id": "CUST001",
+    "note": "Initial call - customer interested in expanding coverage",
+    "timestamp": "2025-09-14T10:54:28.756Z"
+  },
+  {
+    "id": "CONV002",
+    "customer_id": "CUST001",
+    "note": "Follow-up call - provided quote for additional coverage",
+    "timestamp": "2025-09-14T10:54:28.756Z"
+  },
+  {
+    "id": "CONV003",
+    "customer_id": "CUST002",
+    "note": "Customer called about claim processing",
+    "timestamp": "2025-09-14T10:54:28.756Z"
+  },
+  {
+    "id": "CONV004",
+    "customer_id": "CUST002",
+    "note": "Claim resolved, customer satisfied",
+    "timestamp": "2025-09-14T10:54:28.756Z"
+  },
+  {
+    "id": "CONV1757848547347",
+    "customer_id": "CUST001",
+    "note": "Test note",
+    "timestamp": "2025-09-14T11:15:47.347Z"
+  },
+  {
+    "id": "CONV1757849158833",
+    "customer_id": "CUST001",
+    "note": "TEST",
+    "timestamp": "2025-09-14T11:25:58.833Z"
+  },
+  {
+    "id": "CONV1757849160782",
+    "customer_id": "CUST001",
+    "note": "TEST",
+    "timestamp": "2025-09-14T11:26:00.782Z"
+  },
+  {
+    "id": "CONV1757849335620",
+    "customer_id": "CUST001",
+    "note": "jfds",
+    "timestamp": "2025-09-14T11:28:55.620Z"
+  },
+  {
+    "id": "CONV1757849459663",
+    "customer_id": "CUST1757848554217",
+    "note": "hello",
+    "timestamp": "2025-09-14T11:30:59.663Z"
+  },
+  {
+    "id": "CONV1757849628906",
+    "customer_id": "CUST001",
+    "note": "faks",
+    "timestamp": "2025-09-14T11:33:48.906Z"
+  },
+  {
+    "id": "CONV1757852730271",
+    "customer_id": "CUST1757852711323",
+    "note": "need to buy a policy",
+    "timestamp": "2025-09-14T12:25:30.271Z"
+  }
+]
